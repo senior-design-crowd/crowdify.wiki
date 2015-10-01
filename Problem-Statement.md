@@ -20,9 +20,11 @@
 ##Cloud backup
   - Ownership
   - Privacy
+
 ##Enterprise backup
   - Difficult to maintain
   - Not cost effective
   - Reliability
+
 ##Personal backup
   - Reliability
