@@ -1,0 +1,28 @@
+#Background
+
+  - Backups are systems for duplicating one’s data and storing it in another place
+  - Data loss is a fundamental, widespread problem of computing
+  - 25% of PC users experience data loss every year
+  - 100% of all data storage devices will fail [1]
+  - Data loss can bring business and development to a halt: 7 out of 10 of small businesses that experience major data loss go out of business in a year [1]
+  - Estimated $18.2 Billion Annual Data Loss Cost in U.S. [2]
+
+#Problem
+
+##Backup systems have difficulty providing:
+  - Data ownership
+  - Privacy
+  - System reliability
+  - Ease of use
+
+#Previous Solutions
+
+  - Cloud backup
+    - Ownership
+    - Privacy
+  - Enterprise backup
+    - Difficult to maintain
+    - Not cost effective
+    - Reliability
+  - Personal backup
+    - Reliability
