@@ -17,12 +17,12 @@
 
 #Previous Solutions
 
-  - Cloud backup
-    - Ownership
-    - Privacy
-  - Enterprise backup
-    - Difficult to maintain
-    - Not cost effective
-    - Reliability
-  - Personal backup
-    - Reliability
+##Cloud backup
+  - Ownership
+  - Privacy
+##Enterprise backup
+  - Difficult to maintain
+  - Not cost effective
+  - Reliability
+##Personal backup
+  - Reliability
