@@ -26,7 +26,7 @@ Backup systems have difficulty providing:
   - Not cost effective
   - Reliability
 
-##Personal backup
+ - Personal backup
   - Reliability
 
 #Solution
