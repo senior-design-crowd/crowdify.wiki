@@ -9,7 +9,7 @@
 
 #Problem
 
-##Backup systems have difficulty providing:
+Backup systems have difficulty providing:
   - Data ownership
   - Privacy
   - System reliability
@@ -17,14 +17,20 @@
 
 #Previous Solutions
 
-##Cloud backup
+ - Cloud backup
   - Ownership
   - Privacy
 
-##Enterprise backup
+ - Enterprise backup
   - Difficult to maintain
   - Not cost effective
   - Reliability
 
 ##Personal backup
   - Reliability
+
+#Solution
+  - Dedicated storage solutions installed in each network
+  - Each backup system stores foreign and local backups
+  - Data is distributed as widely as the system is installed
+  - Foreign backups are entirely private
