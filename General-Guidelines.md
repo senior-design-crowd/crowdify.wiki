@@ -1,0 +1,1 @@
+Issues should follow the SMART acronym: https://en.wikipedia.org/wiki/SMART_criteria
