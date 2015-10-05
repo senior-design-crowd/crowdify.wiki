@@ -34,3 +34,5 @@ Backup systems have difficulty providing:
   - Each backup system stores foreign and local backups
   - Data is distributed as widely as the system is installed
   - Foreign backups are entirely private
+
+Our backup system will redundancy and wide geographic distribution to create greater reliability. We imagine at least one storage system per network. These storage systems will be interconnected, allowing them to share data. Shared data will be made private through encryption. The data will be distributed as widely as the networks using these devices, encouraging hardware redundancy. 
