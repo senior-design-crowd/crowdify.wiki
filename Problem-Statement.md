@@ -9,8 +9,8 @@
 
 Data loss is a fundamental, widespread problem in computing.  In a single year, 25% of PC users will lose their data.  Furthermore, 100% of all data storage technologies, ranging from magnetic tapes to hard drives to solid state storage, will inevitably fail.[1]  Data loss is not only unavoidable, it is potentially devastating.  7 out of 10 small businesses that experience major data loss go out of business in a year.[1]  Moreover, the U.S. loses an estimated $18.2 Billion every year due to data loss.[2]  Almost every industry relies on accurately storing and accessing information, whether this be in the form of financial archives, software developmental codes, customer data, order records, etc.  Without backups, which are systems for duplicating one’s data and storing it in another place, most industries would fail because of data loss.
 
-[1] http://www.imagineiti.com/backup/biggest-backup-mistake/
-[2] https://gbr.pepperdine.edu/2010/08/the-cost-of-lost-data/
+  1. http://www.imagineiti.com/backup/biggest-backup-mistake/
+  2. https://gbr.pepperdine.edu/2010/08/the-cost-of-lost-data/
 
 #Problem
 
