@@ -10,12 +10,7 @@ Data loss is a fundamental, widespread problem in computing.  In a single year, 
 
 #Problem
 
-While each backup system provides capability 
-#Previous Solutions
-
-There a number of previous solutions to the data loss problem which can be separated into three categories: cloud backup, enterprise backup, and personal backup. Cloud backup is a service such as Dropbox and Google Drive in which users upload files that are usually stored in a company’s data center. Enterprise backup is a solution often used in corporate environments in which specialized backup software is deployed to on premise servers responsible for continually backing up the files of all the computers in their local network. Personal backup is then the solution used by diligent individual users which involves regularly saving their files to external storage devices or media.
-
-However each of these solutions has a number of flaws. With cloud backup, often there is a legal issue in that the company offering the service owns the data that is backed up. There is also the privacy issue that all of the user’s data is located on the computers of this company and they have no control over what the company chooses to do with it. Enterprise backup can be difficult to maintain, is often not cost effective, and isn’t as reliable as it should be. Personal backup has the main issue of not being very reliable, as it all depends on the ability of a single user to correctly backup the data and ensure the storage device or medium is properly and securely stored.
+There are a number of current solutions to the data loss problem which can be separated into three categories: cloud backup, enterprise backup, and personal backup. Cloud backup is a service such as Dropbox and Google Drive in which users upload files that are usually stored in a company’s data center.  Personal backup is then the solution used by diligent individual users which involves regularly saving their files to external storage devices or media.  However both of these solutions has a number of flaws. With cloud backup, often there is a legal issue in that the company offering the service owns the data that is backed up. There is also the privacy issue that all of the user’s data is located on the computers of this company and they have no control over what the company chooses to do with it.  Personal backup has the main issue of not being very reliable, as it all depends on the ability of a single user to correctly backup the data and ensure the storage device or medium is properly and securely stored.
 
 #Solution
 
