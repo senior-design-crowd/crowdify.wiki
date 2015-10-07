@@ -14,7 +14,7 @@ There are a number of current solutions to the data loss problem which can be se
 
 #Solution
 
-Our backup system will use redundancy and wide geographic distribution to create greater reliability. We imagine at least one storage system per network. These storage systems will be interconnected, allowing them to share data. Shared data will be made private through encryption. The data will be distributed as widely as the networks using these devices, encouraging hardware redundancy. Regarding ownership, we will not have access to the users' data, and each user's data will be only be accessible by the user who owns the data through encryption as mentioned above. 
+Our backup system will use redundancy and wide geographic distribution to create greater resiliency. We imagine at least one storage system per network. These storage systems will be interconnected, allowing them to share data. Shared data will be made private through encryption. The data will be distributed as widely as the networks using these devices, encouraging hardware redundancy. Regarding authenticity, we will not have access to the users' data, and each user's data will be only be accessible by the user who owns the data through encryption as mentioned above. 
 
 #Problem
 
